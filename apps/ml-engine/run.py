@@ -15,6 +15,8 @@ from etl.step4_feat import build_features, build_macro
 from etl.step5_tgt  import build_targets
 
 
+import utils.transport
+import utils.session
 def main():
     sub      = build_sub_10k()
     tickers  = build_ticker_map(sub)
