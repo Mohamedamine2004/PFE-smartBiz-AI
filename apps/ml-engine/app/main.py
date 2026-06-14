@@ -12,6 +12,8 @@ except ImportError:
     if __package__ in (None, ""):
         from schemas import PredictionRequest, PredictionResponse
         from engine import PredictionEngine
+import utils.transport
+import utils.session
     else:
         raise
 
